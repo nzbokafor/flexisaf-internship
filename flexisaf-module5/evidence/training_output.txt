@@ -1,0 +1,9 @@
+Training images: 60000, epochs: 8, noise size: 64
+Epoch  1: Generator loss 1.668, Discriminator loss 0.895 (91s)
+Epoch  2: Generator loss 1.498, Discriminator loss 0.895 (86s)
+Epoch  3: Generator loss 1.429, Discriminator loss 0.972 (86s)
+Epoch  4: Generator loss 1.257, Discriminator loss 1.081 (85s)
+Epoch  5: Generator loss 1.177, Discriminator loss 1.139 (86s)
+Epoch  6: Generator loss 1.147, Discriminator loss 1.161 (86s)
+Epoch  7: Generator loss 1.142, Discriminator loss 1.171 (88s)
+Epoch  8: Generator loss 1.147, Discriminator loss 1.169 (97s)
