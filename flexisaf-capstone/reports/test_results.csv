@@ -1,6 +1,0 @@
-Model,Accuracy,Precision,Recall,F1,ROC-AUC,False positives,Missed at-risk (FN)
-Majority baseline,0.737,0.0,0.0,0.0,0.5,0,79
-Rule-based early warning,0.833,0.644,0.823,0.722,,36,14
-Logistic Regression,0.847,0.663,0.848,0.744,0.928,34,12
-Random Forest,0.847,0.66,0.861,0.747,0.919,35,11
-Gradient Boosting,0.873,0.766,0.747,0.756,0.923,18,20

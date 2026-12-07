@@ -1,4 +1,0 @@
-,Estimate,95% CI low,95% CI high
-Recall,0.835,0.75,0.912
-Precision,0.71,0.615,0.804
-ROC-AUC,0.928,0.894,0.957
