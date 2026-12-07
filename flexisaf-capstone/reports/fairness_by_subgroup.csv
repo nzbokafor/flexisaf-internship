@@ -1,0 +1,9 @@
+Attribute,Group,Learners,At-risk rate,Recall,False positive rate
+programme,Arts,67,0.328,0.955,0.156
+programme,Commercial,104,0.192,0.8,0.107
+programme,Science,129,0.287,0.784,0.12
+class_level,SS1,104,0.231,0.917,0.1
+class_level,SS2,102,0.324,0.818,0.13
+class_level,SS3,94,0.234,0.773,0.139
+home_device,Has device,234,0.226,0.868,0.11
+home_device,No device,66,0.394,0.769,0.175

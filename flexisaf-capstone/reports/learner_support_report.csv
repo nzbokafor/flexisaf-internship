@@ -1,0 +1,301 @@
+student_id,risk_probability,risk_tier,confidence,top_factors,suggested_next_step (staff to review)
+STU100155,0.99,High,Clear,"low attendance, low quiz scores, weak prior GPA",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU100208,0.99,High,Clear,"low quiz scores, low attendance, weak prior GPA",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100566,0.99,High,Clear,"low quiz scores, low attendance, weak prior GPA",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU101074,0.99,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU100676,0.99,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100958,0.99,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU100323,0.99,High,Clear,"low attendance, weak prior GPA, low quiz scores",attendance follow-up call with parent/guardian; academic mentor assigned
+STU100620,0.98,High,Clear,"low quiz scores, low attendance, weak prior GPA",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100337,0.98,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU100754,0.98,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU101029,0.98,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU100259,0.98,High,Clear,"weak prior GPA, low attendance, low quiz scores",academic mentor assigned; attendance follow-up call with parent/guardian
+STU101311,0.98,High,Clear,"low quiz scores, low attendance, rarely logs in",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100348,0.97,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100451,0.97,High,Clear,"low quiz scores, frequent late submissions, weak prior GPA",small-group tutoring in weak subjects; weekly assignment check-in with form teacher
+STU100263,0.96,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100220,0.96,High,Clear,"frequent late submissions, low attendance, low quiz scores",weekly assignment check-in with form teacher; attendance follow-up call with parent/guardian
+STU100665,0.96,High,Clear,"low quiz scores, frequent late submissions, weak prior GPA",small-group tutoring in weak subjects; weekly assignment check-in with form teacher
+STU100038,0.95,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU101188,0.95,High,Clear,"low quiz scores, low attendance, missing assignments",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100484,0.94,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU100089,0.94,High,Clear,"weak prior GPA, low attendance, frequent late submissions",academic mentor assigned; attendance follow-up call with parent/guardian
+STU100989,0.94,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU101291,0.93,High,Clear,"low quiz scores, weak prior GPA, frequent late submissions",small-group tutoring in weak subjects; academic mentor assigned
+STU100561,0.92,High,Clear,"weak prior GPA, low quiz scores, frequent late submissions",academic mentor assigned; small-group tutoring in weak subjects
+STU101348,0.92,High,Clear,"low quiz scores, weak prior GPA, rarely logs in",small-group tutoring in weak subjects; academic mentor assigned
+STU100293,0.92,High,Clear,"low quiz scores, low attendance, weak prior GPA",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU101214,0.92,High,Clear,"low quiz scores, weak prior GPA, frequent late submissions",small-group tutoring in weak subjects; academic mentor assigned
+STU100450,0.91,High,Clear,"weak prior GPA, low attendance, low quiz scores",academic mentor assigned; attendance follow-up call with parent/guardian
+STU101139,0.91,High,Clear,"low quiz scores, low attendance, rarely logs in",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100647,0.91,High,Clear,"low attendance, weak prior GPA, rarely logs in",attendance follow-up call with parent/guardian; academic mentor assigned
+STU100014,0.91,High,Clear,"weak prior GPA, low attendance, rarely logs in",academic mentor assigned; attendance follow-up call with parent/guardian
+STU100872,0.9,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100489,0.9,High,Clear,"low quiz scores, weak prior GPA, missing assignments",small-group tutoring in weak subjects; academic mentor assigned
+STU101359,0.9,High,Clear,"rarely logs in, low quiz scores, weak prior GPA",LMS orientation and reminders; small-group tutoring in weak subjects
+STU100852,0.9,High,Clear,"low quiz scores, low attendance, rarely logs in",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU101234,0.88,High,Clear,"low attendance, low quiz scores, frequent late submissions",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU101257,0.88,High,Clear,"low attendance, low quiz scores, attendance below 75%",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU100526,0.88,High,Clear,"low quiz scores, weak prior GPA, missing assignments",small-group tutoring in weak subjects; academic mentor assigned
+STU100260,0.88,High,Clear,"weak prior GPA, missing assignments, low quiz scores",academic mentor assigned; weekly assignment check-in with form teacher
+STU100019,0.87,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100990,0.86,High,Clear,"low quiz scores, rarely logs in, frequent late submissions",small-group tutoring in weak subjects; LMS orientation and reminders
+STU101016,0.86,High,Clear,"low quiz scores, weak prior GPA, rarely logs in",small-group tutoring in weak subjects; academic mentor assigned
+STU100146,0.85,High,Clear,"low quiz scores, rarely logs in, weak prior GPA",small-group tutoring in weak subjects; LMS orientation and reminders
+STU101173,0.85,High,Clear,"low attendance, weak prior GPA, frequent late submissions",attendance follow-up call with parent/guardian; academic mentor assigned
+STU101290,0.85,High,Clear,"low attendance, frequent late submissions, attendance below 75%",attendance follow-up call with parent/guardian; weekly assignment check-in with form teacher
+STU101324,0.84,High,Clear,"low attendance, weak prior GPA, low quiz scores",attendance follow-up call with parent/guardian; academic mentor assigned
+STU101039,0.84,High,Clear,"low quiz scores, low attendance, weak prior GPA",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100660,0.84,High,Clear,"weak prior GPA, low attendance, missing assignments",academic mentor assigned; attendance follow-up call with parent/guardian
+STU100875,0.83,High,Clear,"low quiz scores, rarely logs in, low attendance",small-group tutoring in weak subjects; LMS orientation and reminders
+STU100034,0.83,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU101329,0.83,High,Clear,"low quiz scores, low attendance, rarely logs in",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100050,0.83,High,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU100463,0.82,High,Clear,"low attendance, low quiz scores, rarely logs in",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU100513,0.82,High,Clear,"low attendance, weak prior GPA, frequent late submissions",attendance follow-up call with parent/guardian; academic mentor assigned
+STU101052,0.82,High,Clear,"missing assignments, low attendance, frequent late submissions",weekly assignment check-in with form teacher; attendance follow-up call with parent/guardian
+STU101459,0.81,High,Clear,"low quiz scores, low attendance, attendance below 75%",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU101090,0.81,High,Clear,"low attendance, low quiz scores, weak prior GPA",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU100900,0.8,High,Clear,"low quiz scores, frequent late submissions, weak prior GPA",small-group tutoring in weak subjects; weekly assignment check-in with form teacher
+STU100461,0.79,High,Clear,"low attendance, weak prior GPA, low quiz scores",attendance follow-up call with parent/guardian; academic mentor assigned
+STU101417,0.79,High,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100690,0.79,High,Clear,"weak prior GPA, missing assignments, frequent late submissions",academic mentor assigned; weekly assignment check-in with form teacher
+STU100623,0.79,High,Clear,"low quiz scores, frequent late submissions, low attendance",small-group tutoring in weak subjects; weekly assignment check-in with form teacher
+STU101379,0.78,High,Clear,"low attendance, low quiz scores, frequent late submissions",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU101205,0.78,High,Clear,"rarely logs in, weak prior GPA, low quiz scores",LMS orientation and reminders; academic mentor assigned
+STU101109,0.77,High,Clear,"low quiz scores, rarely logs in, low attendance",small-group tutoring in weak subjects; LMS orientation and reminders
+STU100909,0.76,High,Clear,"low quiz scores, low attendance, rarely logs in",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU101337,0.76,High,Clear,"low quiz scores, low attendance, missing assignments",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU101495,0.75,Medium,Clear,"low quiz scores, weak prior GPA, missing assignments",small-group tutoring in weak subjects; academic mentor assigned
+STU101243,0.75,Medium,Clear,"rarely logs in, low attendance, low quiz scores",LMS orientation and reminders; attendance follow-up call with parent/guardian
+STU100310,0.75,Medium,Clear,"rarely logs in, missing assignments, frequent late submissions",LMS orientation and reminders; weekly assignment check-in with form teacher
+STU100677,0.74,Medium,Clear,"weak prior GPA, low quiz scores, rarely logs in",academic mentor assigned; small-group tutoring in weak subjects
+STU100447,0.73,Medium,Clear,"low quiz scores, frequent late submissions, weak prior GPA",small-group tutoring in weak subjects; weekly assignment check-in with form teacher
+STU100615,0.72,Medium,Clear,"low quiz scores, rarely logs in, weak prior GPA",small-group tutoring in weak subjects; LMS orientation and reminders
+STU101312,0.72,Medium,Clear,"low attendance, weak prior GPA, attendance below 75%",attendance follow-up call with parent/guardian; academic mentor assigned
+STU100206,0.71,Medium,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU101414,0.7,Medium,Clear,"weak prior GPA, missing assignments, low quiz scores",academic mentor assigned; weekly assignment check-in with form teacher
+STU100445,0.68,Medium,Clear,"low quiz scores, low attendance, attendance below 75%",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100992,0.68,Medium,Clear,"low quiz scores, rarely logs in, weak prior GPA",small-group tutoring in weak subjects; LMS orientation and reminders
+STU101069,0.68,Medium,Clear,"low quiz scores, weak prior GPA, rarely logs in",small-group tutoring in weak subjects; academic mentor assigned
+STU101462,0.67,Medium,Clear,"low quiz scores, missing assignments, weak prior GPA",small-group tutoring in weak subjects; weekly assignment check-in with form teacher
+STU101412,0.66,Medium,Clear,"weak prior GPA, low quiz scores, low attendance",academic mentor assigned; small-group tutoring in weak subjects
+STU100645,0.65,Medium,Clear,"weak prior GPA, missing assignments, low attendance",academic mentor assigned; weekly assignment check-in with form teacher
+STU100564,0.65,Medium,Clear,"low quiz scores, weak prior GPA, low attendance",small-group tutoring in weak subjects; academic mentor assigned
+STU101397,0.64,Medium,"Uncertain (close to threshold), review with care","weak prior GPA, low quiz scores, frequent late submissions",academic mentor assigned; small-group tutoring in weak subjects
+STU100100,0.62,Medium,"Uncertain (close to threshold), review with care","low quiz scores, low attendance, missing assignments",small-group tutoring in weak subjects; attendance follow-up call with parent/guardian
+STU100773,0.62,Medium,"Uncertain (close to threshold), review with care","rarely logs in, low quiz scores, missing assignments",LMS orientation and reminders; small-group tutoring in weak subjects
+STU101447,0.61,Medium,"Uncertain (close to threshold), review with care","low attendance, attendance below 75%, low quiz scores",attendance follow-up call with parent/guardian; small-group tutoring in weak subjects
+STU100116,0.61,Medium,"Uncertain (close to threshold), review with care","weak prior GPA, frequent late submissions, missing assignments",academic mentor assigned; weekly assignment check-in with form teacher
+STU100156,0.61,Medium,"Uncertain (close to threshold), review with care","low quiz scores, rarely logs in, low attendance",small-group tutoring in weak subjects; LMS orientation and reminders
+STU101343,0.6,Medium,"Uncertain (close to threshold), review with care","weak prior GPA, low attendance, missing assignments",academic mentor assigned; attendance follow-up call with parent/guardian
+STU100591,0.59,Medium,"Uncertain (close to threshold), review with care","weak prior GPA, low attendance, attendance below 75%",academic mentor assigned; attendance follow-up call with parent/guardian
+STU100079,0.59,Medium,"Uncertain (close to threshold), review with care","rarely logs in, weak prior GPA, low quiz scores",LMS orientation and reminders; academic mentor assigned
+STU101466,0.54,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU101178,0.53,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100934,0.53,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU101277,0.52,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100871,0.52,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100730,0.51,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100210,0.51,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100194,0.51,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU101010,0.49,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100688,0.49,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100761,0.48,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100659,0.48,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100322,0.47,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU101419,0.47,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU101187,0.45,Low,"Uncertain (close to threshold), review with care",-,No action; routine monitoring
+STU100498,0.44,Low,Clear,-,No action; routine monitoring
+STU100178,0.44,Low,Clear,-,No action; routine monitoring
+STU101179,0.44,Low,Clear,-,No action; routine monitoring
+STU100283,0.42,Low,Clear,-,No action; routine monitoring
+STU101295,0.42,Low,Clear,-,No action; routine monitoring
+STU101095,0.41,Low,Clear,-,No action; routine monitoring
+STU101099,0.4,Low,Clear,-,No action; routine monitoring
+STU101374,0.4,Low,Clear,-,No action; routine monitoring
+STU101356,0.38,Low,Clear,-,No action; routine monitoring
+STU100485,0.36,Low,Clear,-,No action; routine monitoring
+STU100511,0.36,Low,Clear,-,No action; routine monitoring
+STU100344,0.35,Low,Clear,-,No action; routine monitoring
+STU101134,0.35,Low,Clear,-,No action; routine monitoring
+STU100505,0.34,Low,Clear,-,No action; routine monitoring
+STU101322,0.34,Low,Clear,-,No action; routine monitoring
+STU101000,0.34,Low,Clear,-,No action; routine monitoring
+STU101174,0.33,Low,Clear,-,No action; routine monitoring
+STU100621,0.33,Low,Clear,-,No action; routine monitoring
+STU100574,0.33,Low,Clear,-,No action; routine monitoring
+STU100320,0.33,Low,Clear,-,No action; routine monitoring
+STU100316,0.32,Low,Clear,-,No action; routine monitoring
+STU101434,0.32,Low,Clear,-,No action; routine monitoring
+STU100533,0.32,Low,Clear,-,No action; routine monitoring
+STU100836,0.32,Low,Clear,-,No action; routine monitoring
+STU101318,0.31,Low,Clear,-,No action; routine monitoring
+STU100589,0.29,Low,Clear,-,No action; routine monitoring
+STU100527,0.29,Low,Clear,-,No action; routine monitoring
+STU100812,0.29,Low,Clear,-,No action; routine monitoring
+STU101021,0.28,Low,Clear,-,No action; routine monitoring
+STU100085,0.28,Low,Clear,-,No action; routine monitoring
+STU101208,0.28,Low,Clear,-,No action; routine monitoring
+STU101424,0.27,Low,Clear,-,No action; routine monitoring
+STU101065,0.27,Low,Clear,-,No action; routine monitoring
+STU100921,0.27,Low,Clear,-,No action; routine monitoring
+STU100613,0.26,Low,Clear,-,No action; routine monitoring
+STU100584,0.26,Low,Clear,-,No action; routine monitoring
+STU100550,0.25,Low,Clear,-,No action; routine monitoring
+STU101168,0.24,Low,Clear,-,No action; routine monitoring
+STU101426,0.24,Low,Clear,-,No action; routine monitoring
+STU100063,0.24,Low,Clear,-,No action; routine monitoring
+STU100133,0.23,Low,Clear,-,No action; routine monitoring
+STU100300,0.23,Low,Clear,-,No action; routine monitoring
+STU100520,0.23,Low,Clear,-,No action; routine monitoring
+STU101260,0.23,Low,Clear,-,No action; routine monitoring
+STU100375,0.22,Low,Clear,-,No action; routine monitoring
+STU101195,0.21,Low,Clear,-,No action; routine monitoring
+STU100016,0.2,Low,Clear,-,No action; routine monitoring
+STU101481,0.2,Low,Clear,-,No action; routine monitoring
+STU100587,0.2,Low,Clear,-,No action; routine monitoring
+STU101378,0.19,Low,Clear,-,No action; routine monitoring
+STU101316,0.19,Low,Clear,-,No action; routine monitoring
+STU100885,0.19,Low,Clear,-,No action; routine monitoring
+STU100790,0.18,Low,Clear,-,No action; routine monitoring
+STU101162,0.18,Low,Clear,-,No action; routine monitoring
+STU101275,0.18,Low,Clear,-,No action; routine monitoring
+STU101024,0.18,Low,Clear,-,No action; routine monitoring
+STU100256,0.18,Low,Clear,-,No action; routine monitoring
+STU100929,0.18,Low,Clear,-,No action; routine monitoring
+STU100642,0.18,Low,Clear,-,No action; routine monitoring
+STU100997,0.17,Low,Clear,-,No action; routine monitoring
+STU100341,0.16,Low,Clear,-,No action; routine monitoring
+STU100611,0.16,Low,Clear,-,No action; routine monitoring
+STU100441,0.16,Low,Clear,-,No action; routine monitoring
+STU101368,0.15,Low,Clear,-,No action; routine monitoring
+STU100459,0.15,Low,Clear,-,No action; routine monitoring
+STU100807,0.15,Low,Clear,-,No action; routine monitoring
+STU101472,0.14,Low,Clear,-,No action; routine monitoring
+STU100149,0.13,Low,Clear,-,No action; routine monitoring
+STU100117,0.13,Low,Clear,-,No action; routine monitoring
+STU100326,0.13,Low,Clear,-,No action; routine monitoring
+STU100747,0.13,Low,Clear,-,No action; routine monitoring
+STU101008,0.13,Low,Clear,-,No action; routine monitoring
+STU100786,0.13,Low,Clear,-,No action; routine monitoring
+STU100846,0.13,Low,Clear,-,No action; routine monitoring
+STU100906,0.13,Low,Clear,-,No action; routine monitoring
+STU100945,0.13,Low,Clear,-,No action; routine monitoring
+STU101251,0.12,Low,Clear,-,No action; routine monitoring
+STU100064,0.12,Low,Clear,-,No action; routine monitoring
+STU101186,0.12,Low,Clear,-,No action; routine monitoring
+STU101387,0.12,Low,Clear,-,No action; routine monitoring
+STU100706,0.11,Low,Clear,-,No action; routine monitoring
+STU100594,0.11,Low,Clear,-,No action; routine monitoring
+STU101123,0.1,Low,Clear,-,No action; routine monitoring
+STU101460,0.1,Low,Clear,-,No action; routine monitoring
+STU100523,0.1,Low,Clear,-,No action; routine monitoring
+STU101319,0.09,Low,Clear,-,No action; routine monitoring
+STU101408,0.09,Low,Clear,-,No action; routine monitoring
+STU100339,0.09,Low,Clear,-,No action; routine monitoring
+STU101354,0.09,Low,Clear,-,No action; routine monitoring
+STU100882,0.09,Low,Clear,-,No action; routine monitoring
+STU101382,0.08,Low,Clear,-,No action; routine monitoring
+STU100809,0.08,Low,Clear,-,No action; routine monitoring
+STU100302,0.08,Low,Clear,-,No action; routine monitoring
+STU100927,0.07,Low,Clear,-,No action; routine monitoring
+STU100922,0.07,Low,Clear,-,No action; routine monitoring
+STU101347,0.07,Low,Clear,-,No action; routine monitoring
+STU100287,0.07,Low,Clear,-,No action; routine monitoring
+STU100371,0.07,Low,Clear,-,No action; routine monitoring
+STU100305,0.07,Low,Clear,-,No action; routine monitoring
+STU101107,0.07,Low,Clear,-,No action; routine monitoring
+STU100440,0.06,Low,Clear,-,No action; routine monitoring
+STU100541,0.06,Low,Clear,-,No action; routine monitoring
+STU100892,0.06,Low,Clear,-,No action; routine monitoring
+STU100638,0.06,Low,Clear,-,No action; routine monitoring
+STU100569,0.06,Low,Clear,-,No action; routine monitoring
+STU100144,0.06,Low,Clear,-,No action; routine monitoring
+STU100598,0.06,Low,Clear,-,No action; routine monitoring
+STU100502,0.06,Low,Clear,-,No action; routine monitoring
+STU101334,0.05,Low,Clear,-,No action; routine monitoring
+STU100392,0.05,Low,Clear,-,No action; routine monitoring
+STU100157,0.05,Low,Clear,-,No action; routine monitoring
+STU100335,0.05,Low,Clear,-,No action; routine monitoring
+STU101111,0.05,Low,Clear,-,No action; routine monitoring
+STU100290,0.05,Low,Clear,-,No action; routine monitoring
+STU100558,0.04,Low,Clear,-,No action; routine monitoring
+STU100632,0.04,Low,Clear,-,No action; routine monitoring
+STU100867,0.04,Low,Clear,-,No action; routine monitoring
+STU100684,0.04,Low,Clear,-,No action; routine monitoring
+STU100357,0.04,Low,Clear,-,No action; routine monitoring
+STU100438,0.04,Low,Clear,-,No action; routine monitoring
+STU100121,0.04,Low,Clear,-,No action; routine monitoring
+STU101125,0.04,Low,Clear,-,No action; routine monitoring
+STU101247,0.04,Low,Clear,-,No action; routine monitoring
+STU100389,0.04,Low,Clear,-,No action; routine monitoring
+STU100585,0.04,Low,Clear,-,No action; routine monitoring
+STU100396,0.04,Low,Clear,-,No action; routine monitoring
+STU100814,0.03,Low,Clear,-,No action; routine monitoring
+STU101114,0.03,Low,Clear,-,No action; routine monitoring
+STU100199,0.03,Low,Clear,-,No action; routine monitoring
+STU101430,0.03,Low,Clear,-,No action; routine monitoring
+STU100655,0.03,Low,Clear,-,No action; routine monitoring
+STU101225,0.03,Low,Clear,-,No action; routine monitoring
+STU101285,0.03,Low,Clear,-,No action; routine monitoring
+STU100652,0.03,Low,Clear,-,No action; routine monitoring
+STU100669,0.03,Low,Clear,-,No action; routine monitoring
+STU100127,0.03,Low,Clear,-,No action; routine monitoring
+STU100661,0.03,Low,Clear,-,No action; routine monitoring
+STU100939,0.03,Low,Clear,-,No action; routine monitoring
+STU101185,0.03,Low,Clear,-,No action; routine monitoring
+STU100160,0.03,Low,Clear,-,No action; routine monitoring
+STU100338,0.02,Low,Clear,-,No action; routine monitoring
+STU100267,0.02,Low,Clear,-,No action; routine monitoring
+STU101048,0.02,Low,Clear,-,No action; routine monitoring
+STU100363,0.02,Low,Clear,-,No action; routine monitoring
+STU100088,0.02,Low,Clear,-,No action; routine monitoring
+STU101415,0.02,Low,Clear,-,No action; routine monitoring
+STU100010,0.02,Low,Clear,-,No action; routine monitoring
+STU100896,0.02,Low,Clear,-,No action; routine monitoring
+STU100304,0.02,Low,Clear,-,No action; routine monitoring
+STU100890,0.02,Low,Clear,-,No action; routine monitoring
+STU100998,0.02,Low,Clear,-,No action; routine monitoring
+STU100434,0.02,Low,Clear,-,No action; routine monitoring
+STU100306,0.02,Low,Clear,-,No action; routine monitoring
+STU100748,0.02,Low,Clear,-,No action; routine monitoring
+STU100606,0.01,Low,Clear,-,No action; routine monitoring
+STU101301,0.01,Low,Clear,-,No action; routine monitoring
+STU101330,0.01,Low,Clear,-,No action; routine monitoring
+STU101446,0.01,Low,Clear,-,No action; routine monitoring
+STU100159,0.01,Low,Clear,-,No action; routine monitoring
+STU100903,0.01,Low,Clear,-,No action; routine monitoring
+STU100379,0.01,Low,Clear,-,No action; routine monitoring
+STU100148,0.01,Low,Clear,-,No action; routine monitoring
+STU100580,0.01,Low,Clear,-,No action; routine monitoring
+STU100894,0.01,Low,Clear,-,No action; routine monitoring
+STU101457,0.01,Low,Clear,-,No action; routine monitoring
+STU101399,0.01,Low,Clear,-,No action; routine monitoring
+STU100641,0.01,Low,Clear,-,No action; routine monitoring
+STU100746,0.01,Low,Clear,-,No action; routine monitoring
+STU101124,0.01,Low,Clear,-,No action; routine monitoring
+STU100244,0.01,Low,Clear,-,No action; routine monitoring
+STU101338,0.01,Low,Clear,-,No action; routine monitoring
+STU101050,0.01,Low,Clear,-,No action; routine monitoring
+STU100226,0.01,Low,Clear,-,No action; routine monitoring
+STU100238,0.01,Low,Clear,-,No action; routine monitoring
+STU100779,0.01,Low,Clear,-,No action; routine monitoring
+STU100112,0.01,Low,Clear,-,No action; routine monitoring
+STU101488,0.0,Low,Clear,-,No action; routine monitoring
+STU100759,0.0,Low,Clear,-,No action; routine monitoring
+STU100768,0.0,Low,Clear,-,No action; routine monitoring
+STU100106,0.0,Low,Clear,-,No action; routine monitoring
+STU101031,0.0,Low,Clear,-,No action; routine monitoring
+STU101278,0.0,Low,Clear,-,No action; routine monitoring
+STU100793,0.0,Low,Clear,-,No action; routine monitoring
+STU100956,0.0,Low,Clear,-,No action; routine monitoring
+STU100317,0.0,Low,Clear,-,No action; routine monitoring
+STU100848,0.0,Low,Clear,-,No action; routine monitoring
+STU101265,0.0,Low,Clear,-,No action; routine monitoring
+STU101104,0.0,Low,Clear,-,No action; routine monitoring
+STU101450,0.0,Low,Clear,-,No action; routine monitoring
+STU100391,0.0,Low,Clear,-,No action; routine monitoring
+STU100810,0.0,Low,Clear,-,No action; routine monitoring
+STU101385,0.0,Low,Clear,-,No action; routine monitoring
